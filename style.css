@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #eaf6ff;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 70px;
+    gap: 12px;
+}
+
+.logo-img {
+    height: 45px;
+}
+
+.logo-text {
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 16px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: rgba(255,255,255,0.25);
+}
+
+.menu a.active {
+    background-color: white;
+    color: #2563eb;
+    font-weight: 600;
+}
+
+/* ===== SECTION ===== */
+.section-bg {
+    padding: 80px 20px;
+}
+
+.section-content {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+/* WATERMARK LOGO */
+.section-content::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 450px;
+    height: 450px;
+    background: url("logo2.png") no-repeat center;
+    background-size: contain;
+    opacity: 0.1;
+}
+
+.section-content * {
+    position: relative;
+    z-index: 1;
+}
+
+.section-content h1 {
+    font-size: 34px;
+    margin-bottom: 20px;
+    color: #0f172a;
+}
+
+.section-content p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #475569;
+    margin-bottom: 15px;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #2563eb;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tr:hover {
+    background: #f1f5f9;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 25px 0;
+    color: #131820;
+    font-size: 16px;
+}
